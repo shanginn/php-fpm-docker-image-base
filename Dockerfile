@@ -11,7 +11,7 @@ ARG GROUP=$USER
 FROM composer:$COMPOSER_VERSION AS composer
 FROM ghcr.io/roadrunner-server/roadrunner:$RR_VERSION AS roadrunner
 
-FROM php:${PHP_VERSION}-cli-alpine AS base
+FROM php:${PHP_VERSION}-fpm-alpine AS base
 
 ARG GROUP_ID
 ARG USER
